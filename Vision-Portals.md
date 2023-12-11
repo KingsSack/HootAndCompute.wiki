@@ -5,9 +5,7 @@
 - Object Detection using the `TfodProcessor`
 - April Tags using the `AprilTagProcessor`
 ## Examples
-The vision portal object detection utilizes tensor flow lite software. When you train a `tflite` model it will create a `tflite` file which you can than upload to the [[Control Hub]]
-> [!Note]
-> [[Vision Portals]] can detect pixels by default as of the latest version of the FTC SDK
+The vision portal object detection utilizes tensor flow lite software. You can use [[Vision Portals]] to detect pixels, April Tags, or your own `tflite` model!
 
 To create a `VisionPortal` first, create a processor
 ### AprilTagProcessor:
@@ -18,7 +16,7 @@ aprilTag = AprilTagProcessor.easyCreateWithDefaults();
 ### TfodProcessor:
 ```java
 // Create the TensorFlow processor the easy way
-tfod = TfodProcessor.easyCreateWithDefaults();
+tfod = TfodProcessor.easyCreateWithDefaults(); // This will be able to detect pixels
 ```
 After creating your processor, add it to a `VisionPortal`
 ```java
@@ -51,6 +49,8 @@ void init() {
 			.build();
 }
 ```
+>[!Caution]
+>This examples doesn't use `easyCreateWithDefaults()` for the `TfodProcessor` so you will have to provide your own `tflite` model
 ## Example of Using a Vision Portal
 ```java
 package org.firstinspires.ftc.teamcode;
