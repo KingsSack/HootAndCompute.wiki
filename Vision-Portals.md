@@ -6,7 +6,7 @@
 - April Tags using the `AprilTagProcessor`
 ## Examples
 The vision portal object detection utilizes tensor flow lite software. When you train a `tflite` model it will create a `tflite` file which you can than upload to the [[Control Hub]]
-> [!Info]
+> [!Note]
 > [[Vision Portals]] can detect pixels by default as of the latest version of the FTC SDK
 
 To create a `VisionPortal` first, create a processor
