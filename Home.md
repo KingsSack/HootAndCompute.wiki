@@ -1,4 +1,6 @@
 Welcome to the HootAndCompute FTC Team docs!
+>[!Caution]
+>THIS WIKI IS A WORK IN PROGRESS!!!
 # About Hoot And Compute
 We are the high school robotics team at SCDS and we are currently in our `first` season of FTC (First Tech Challenge)
 # Contributing
