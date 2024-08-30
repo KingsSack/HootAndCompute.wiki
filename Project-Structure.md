@@ -58,10 +58,10 @@ import kotlin.math.max
 
 class Fredrick : Robot() {
     // Drive Motors
-    private lateinit var leftFrontDrive: DcMotor
-    private lateinit var rightFrontDrive: DcMotor
-    private lateinit var leftRearDrive: DcMotor
-    private lateinit var rightRearDrive: DcMotor
+    private lateinit var leftFrontDrive : DcMotor
+    private lateinit var rightFrontDrive : DcMotor
+    private lateinit var leftRearDrive : DcMotor
+    private lateinit var rightRearDrive : DcMotor
 
     // Attachments
 
