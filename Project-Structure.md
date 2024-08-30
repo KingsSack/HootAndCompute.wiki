@@ -6,6 +6,7 @@ Hoot and Compute uses an object-oriented programming model, focused around three
 # OpModes
 OpModes are the scripts that control the robot
 >Location: `org.firstinspires.ftc.teamcode`
+
 Each OpMode should have:
 - A robot
 - An init phase
@@ -38,6 +39,7 @@ class ElManual : OpMode() {
 # Robots
 Robots are used to define a different robot in the real world, with its currently connected devices
 >Location: `org.firstinspires.ftc.teamcode.robots`
+
 Robots can have:
 - Motors
 - Sensors
@@ -120,6 +122,7 @@ class Fredrick : Robot() {
 # Attachments
 Attachments add different functionality to a robot
 >Location: `org.firstinspires.ftc.teamcode.attachments`
+
 Attachments must include:
 - An init function
 ## Example
