@@ -1,8 +1,8 @@
 # Object-Oriented
 Hoot and Compute uses an object-oriented programming model, focused around three abstract classes
-1. OpMode/LinearOpMode
-2. Robot (Custom)
-3. Attachment (Custom)
+1. [[OpMode]]/[[LinearOpMode]]
+2. [[Robot]] (Custom)
+3. [[Attachment]] (Custom)
 # OpModes
 OpModes are the scripts that control the robot
 
