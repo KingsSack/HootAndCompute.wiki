@@ -24,6 +24,9 @@ After waiting for start you can create your tick loop (a loop that will be calle
 while (opModeIsActive()) { ... }
 ```
 ## Example of a LinearOpMode:
+<details>
+<summary>Java</summary>
+
 ```java
 package org.firstinspires.ftc.teamcode;
 
@@ -58,3 +61,33 @@ public class AutoMoose extends LinearOpMode {
 	
 }
 ```
+</details>
+
+<details>
+<summary>Kotlin</summary>
+
+```kotlin
+// Import required dependencies
+@Autonomous(name = "Auto Example", group = "Autonomous")
+class AutoMoose : LinearOpMode() {
+    // Declare the connected devices
+    private val robot: HardwareDevice? = null
+    private val imu: IMU? = null
+
+    // Declare constants
+    val SPEED: Double = 1.0
+
+    override fun runOpMode() {
+        // Code will run when init is played
+
+        waitForStart()
+
+
+        // Code will run after start is pressed
+        while (opModeIsActive()) {
+            // Code will run until the Autonomous period is up
+        }
+    }
+}
+```
+</details>
